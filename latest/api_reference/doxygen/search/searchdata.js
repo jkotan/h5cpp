@@ -10,9 +10,9 @@ var indexSectionsWithContent =
   7: "acdeilmnopstv",
   8: "abcdefghilmnoprstuvwxz",
   9: "o",
-  10: "dhiw",
-  11: "acg",
-  12: "dluw"
+  10: "dhi",
+  11: "acdfgmrt",
+  12: "dghltuw"
 };
 
 var indexSectionNames =
